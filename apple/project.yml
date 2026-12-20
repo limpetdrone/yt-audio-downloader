@@ -7,8 +7,7 @@ options:
 
 packages:
   YouTubeKit:
-    url: https://github.com/alexeichhorn/YouTubeKit.git
-    from: "0.4.9"
+    path: Vendor/YouTubeKit
 
 settings:
   DEVELOPMENT_TEAM: 6Z45F3A37G
@@ -33,7 +32,7 @@ targets:
       INFOPLIST_KEY_UILaunchScreen_Generation: YES
       INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
       GENERATE_INFOPLIST_FILE: YES
-      CURRENT_PROJECT_VERSION: 11
+      CURRENT_PROJECT_VERSION: 14
       MARKETING_VERSION: 1.0.0
       TARGETED_DEVICE_FAMILY: "1,2"
       "INFOPLIST_KEY_UISupportedInterfaceOrientations": "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
@@ -54,7 +53,7 @@ targets:
       ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
       INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
       GENERATE_INFOPLIST_FILE: YES
-      CURRENT_PROJECT_VERSION: 11
+      CURRENT_PROJECT_VERSION: 14
       MARKETING_VERSION: 1.0.0
       ENABLE_APP_SANDBOX: YES
       CODE_SIGN_ENTITLEMENTS: Sources/macOS/YTAudioDownloader_macOS.entitlements
